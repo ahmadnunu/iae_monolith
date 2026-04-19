@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pencarian Spesifikasi Mobil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Katalog Mobil Native</h1>
+        <div class="search-box">
+            <input type="text" id="carMake" placeholder="Masukkan merk mobil (contoh: toyota, honda)">
+            <button id="searchBtn">Cari Mobil</button>
+        </div>
+        
+        <div id="loading" style="display: none;">Sedang mencari data...</div>
+        
+        <div id="carResults" class="results-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
